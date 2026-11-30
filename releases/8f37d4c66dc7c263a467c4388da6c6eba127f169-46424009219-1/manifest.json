@@ -1,0 +1,29 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1",
+  "app": "newproj1",
+  "global": "__sveltekit_rd9pcp",
+  "start": "_app/immutable/entry/start.Ce-8Wj02.js",
+  "appEntry": "_app/immutable/entry/app.dN3pgZ9C.js",
+  "styles": [
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/assets/0.DhiSY61-.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/entry/start.Ce-8Wj02.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/lYRoFF1l.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/D_28SEQA.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/entry/app.dN3pgZ9C.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/CuuPTf5N.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/CpplFQFo.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/BX8TuI67.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/nodes/0.DgpkJlSf.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/Bg5NckwE.js",
+    "https://yissok.github.io/newproj1-dist/releases/8f37d4c66dc7c263a467c4388da6c6eba127f169-46424009219-1/_app/immutable/chunks/XZky8OxS.js"
+  ],
+  "social": {
+    "title": "Newproj1",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
