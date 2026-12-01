@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1",
+  "app": "newproj1",
+  "global": "__sveltekit_16enhgy",
+  "start": "_app/immutable/entry/start.DGjk7LKC.js",
+  "appEntry": "_app/immutable/entry/app.BZuSeGlI.js",
+  "styles": [
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/assets/0.DhiSY61-.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/entry/start.DGjk7LKC.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/B2sa8RWq.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/DQ12Xzab.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/entry/app.BZuSeGlI.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/CQBV1WWG.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/Doz721Ru.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/DYcqNsO0.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/nodes/0.M7bLB3qy.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/C97AvHsp.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/CQ7xyixR.js",
+    "https://yissok.github.io/newproj1-dist/releases/97f38404aef160d1de8b7ba8c15eef924ce27b2b-46652436566-1/_app/immutable/chunks/B7joHHm4.js"
+  ],
+  "social": {
+    "title": "Newproj1",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
