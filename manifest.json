@@ -1,25 +1,25 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1",
+  "assets": "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1",
   "app": "newproj1",
-  "global": "__sveltekit_16z1bvf",
-  "start": "_app/immutable/entry/start.BkqD7kll.js",
-  "appEntry": "_app/immutable/entry/app.CTSgn8qH.js",
+  "global": "__sveltekit_1ql54fk",
+  "start": "_app/immutable/entry/start.XXJq7JTB.js",
+  "appEntry": "_app/immutable/entry/app.DVenwwqz.js",
   "styles": [
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/assets/0.DhiSY61-.css"
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/assets/0.DhiSY61-.css"
   ],
   "scripts": [],
   "preloads": [
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/entry/start.BkqD7kll.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/ZCk4rwZZ.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/BOCfw0Bl.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/entry/app.CTSgn8qH.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/BI0pkkAq.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/BOwfBDLt.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/nodes/0.CXtv4wfu.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/DCLYvL4O.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/D38KS1Tz.js",
-    "https://yissok.github.io/newproj1-dist/releases/dbc55f5849eee30449a40f596100163e33ed3d4c-46879101299-1/_app/immutable/chunks/BqTQ9Vi5.js"
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/entry/start.XXJq7JTB.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/ZCk4rwZZ.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/CY76WB2p.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/entry/app.DVenwwqz.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/BI0pkkAq.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/BOwfBDLt.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/nodes/0.CQ_oGqT0.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/BMZ8ZNdK.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/D-hvN-Qb.js",
+    "https://yissok.github.io/newproj1-dist/releases/e2ea7da10cfec45728ba38170d0ad628238c907c-46879839342-1/_app/immutable/chunks/BqTQ9Vi5.js"
   ],
   "social": {
     "title": "Newproj1",
