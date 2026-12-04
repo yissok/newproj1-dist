@@ -1,1 +1,0 @@
-import{V as t,b as i,h as c,a as f}from"./B8e0A0PI.js";import{B as y}from"./C1_mjlTg.js";const b=Symbol("NaN");function m(r,e,n){c&&f();var o=new y(r),s=!t();i(()=>{var a=e();a!==a&&(a=b),s&&a!==null&&typeof a=="object"&&(a={}),o.ensure(a,n)})}export{m as k};
