@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1",
+  "app": "newproj1",
+  "global": "__sveltekit_9utg3b",
+  "start": "_app/immutable/entry/start.D7-NxXaL.js",
+  "appEntry": "_app/immutable/entry/app.BzzaU7Ct.js",
+  "styles": [
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/assets/0.DDjvwRj3.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/entry/start.D7-NxXaL.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/C27rJude.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/3tL4Wjvz.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/entry/app.BzzaU7Ct.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/vjHe7pps.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/Bi2CdEh_.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/nodes/0.DwvTgDlN.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/Bj2UV6Zn.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/DwG04jfj.js",
+    "https://yissok.github.io/newproj1-dist/releases/1cd63d2def5a9623ca68666e7f261cf5b67d8ae3-47671621164-1/_app/immutable/chunks/C9gNSEVq.js"
+  ],
+  "social": {
+    "title": "Newproj1",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
